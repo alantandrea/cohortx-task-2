@@ -1,0 +1,12 @@
+# TRAINING-time dependencies (GPU recommended). Separate from the CPU-only
+# inference deps in ../requirements.txt. These reproduce the LoRA fine-tune of the
+# Apache-2.0 base Mistral-7B-Instruct-v0.3 on the 100 provided rows.
+torch>=2.3
+transformers>=4.44
+peft>=0.12
+trl>=0.9
+datasets>=2.20
+accelerate>=0.33
+openpyxl>=3.1        # read data/Task_2.xlsx
+# After training: merge the adapter and quantize to Q4_K_M GGUF with llama.cpp
+# (convert_hf_to_gguf.py + llama-quantize) for the offline CPU inference model.

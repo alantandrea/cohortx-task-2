@@ -1,0 +1,19 @@
+# Trained model (4.1 GB GGUF) — exceeds GitHub file-size limits.
+# SHA-256 and rebuild instructions are in README.md / training/TRAINING_PROVENANCE.md.
+model/
+
+# Competition data (sponsor-owned) — not redistributed in this public repo
+# (CohortX data-security rule: competition data may not be shared with non-participants).
+data/
+# submission.csv's first column is the verbatim competition test input, so it is
+# likewise not published here; it was submitted via Kaggle and is available to the
+# organisers on request.
+submission*.csv
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Personal / correspondence notes (not part of the deliverable)
+alan_notes.md
+Anas_Alzahrani-request.md

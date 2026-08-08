@@ -1,0 +1,8 @@
+# CohortX Task 2 finalist — offline CPU inference dependencies.
+# Install:  pip install -r requirements.txt
+# NO GPU / CUDA required. No torch / transformers. llama.cpp runs the GGUF on CPU.
+llama-cpp-python==0.3.16
+pandas==2.3.3
+rapidfuzz==3.14.3
+numpy==2.2.6
+psutil==7.0.0
