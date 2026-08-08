@@ -34,6 +34,9 @@ final_submission/
   requirements.txt              CPU inference dependencies (no CUDA / torch)
   run_submission.py             single entry point — generate the submission on CPU
   run_submission.ipynb          same, as a Jupyter notebook
+  kaggle_finalist_notebook.ipynb  the exact notebook run on Kaggle for official
+                                  verification (same pipeline; /kaggle/input bootstrap)
+                                  — kaggle.com/code/alantandrea/cohortx-task-2-finalist-notebook
   submission.csv                the produced 0.80 submission (50 test trials)
 
   model/
