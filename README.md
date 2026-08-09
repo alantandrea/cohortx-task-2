@@ -5,7 +5,7 @@ representation required by CohortX Task 2. This package is **self-contained**: i
 includes the trained model, all inference code, all training code, the training data,
 and the artifacts proving how the model was made.
 
-- **Public leaderboard score:** **0.80000**
+- **Final (private) leaderboard score:** **0.67000**
 - **Runs on:** Intel Core i7 (or equiv.), **16 GB RAM, NO GPU**, fully offline
 - **Measured peak RAM:** **8.37 GB** (< 16 GB) across all 50 test trials, GPU: none
 
@@ -37,7 +37,7 @@ final_submission/
   kaggle_finalist_notebook.ipynb  the exact notebook run on Kaggle for official
                                   verification (same pipeline; /kaggle/input bootstrap)
                                   — kaggle.com/code/alantandrea/cohortx-task-2-finalist-notebook
-  submission.csv                the produced 0.80 submission (50 test trials)
+  submission.csv                the produced final submission (50 test trials)
 
   model/
     mistral-de-all100-q4_k_m.gguf   trained model, Q4_K_M GGUF (4.1 GB, CPU inference)
@@ -133,4 +133,4 @@ Full recipe, hyper-parameters, and the important `CRIT_SUBJECT_RE` detail are in
 | Model load | ~2.4 s |
 | Throughput | ~45–65 s / trial (varies with #criteria) |
 | 50 trials | ~40–55 min |
-| Public LB score | **0.80000** |
+| Final (private) LB score | **0.67000** |
